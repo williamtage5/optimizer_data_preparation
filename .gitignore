@@ -1,0 +1,31 @@
+# 1. 忽略 Python 编译缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 2. 忽略虚拟环境文件夹 (如果你使用了虚拟环境)
+venv/
+.venv/
+env/
+
+# 3. 忽略海量的数据输出文件和日志
+# 强烈建议忽略 Output 文件夹下的所有内容，但保留文件夹结构
+Output/
+*.csv
+*.log
+
+# 4. 忽略本地的数据库文件 (如你之前报错提到的 SQL Server mdf 文件)
+*.mdf
+*.ldf
+*.db
+*.sqlite3
+
+# 5. 忽略包含敏感信息的文件 (如果有密码等)
+.env
+# config_local.py 
+
+# 6. 忽略 VS Code 本地配置
+.vscode/
+data/
+
+组合优化示例说明文档.pdf
